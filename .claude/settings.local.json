@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm i:*)",
+      "Bash(mvn clean:*)",
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "Bash(cat:*)",
+      "Bash(./stop-dev.sh:*)",
+      "Bash(mvn:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(rm:*)",
+      "Bash(mv:*)",
+      "Bash(./start.sh:*)",
+      "Bash(ls:*)",
+      "Bash(for service in chat-service feed-service post-service monitoring-service)",
+      "Bash(do)",
+      "Bash(if [ -f \"$service/pom.xml\" ])",
+      "Bash(then)",
+      "Bash(echo:*)",
+      "Bash(sed:*)",
+      "Bash(fi)",
+      "Bash(done)",
+      "Bash(touch:*)"
+    ],
+    "deny": []
+  }
+}

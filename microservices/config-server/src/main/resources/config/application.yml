@@ -1,0 +1,11 @@
+# Default configuration for all services
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+
+logging:
+  level:
+    org.springframework.cloud.config: INFO
+    com.lambrk: DEBUG

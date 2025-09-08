@@ -1,0 +1,18 @@
+spring:
+  devtools:
+    restart:
+      enabled: true
+      additional-paths: src/main/java
+      exclude: static/**,public/**
+    livereload:
+      enabled: true
+      port: 35730
+  output:
+    ansi:
+      enabled: always
+
+logging:
+  level:
+    com.lambrk.gateway: DEBUG
+    org.springframework.web: DEBUG
+    org.springframework.cloud.gateway: DEBUG
